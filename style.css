@@ -1,0 +1,952 @@
+/*====
+AMANI AIRLINES - MAIN STYLESHEET
+====*/
+/*====
+GLOBAL RESET
+====*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* ====
+   2. WEBSITE COLOUR VARIABLES
+   ==== */
+:root{
+    --navy-blue: #102B50;
+    --ocean-blue:#176B87;
+     --gold: #D5AD62;
+
+    --white: #FFFFFF;
+
+    --gray: #808B96;
+    --light-gray: #E9EDF1;
+    --dark-gray: #454F5B;
+
+    --background-color: #F5F7FA;
+
+    --text-color: #263445;
+
+    --transition: all 0.3s ease;
+}
+/* ====
+   3. GLOBAL BODY STYLING
+   ===== */
+   body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    font-size: 16px;
+   }
+   /* ====
+   4. HEADING STYLES
+   ==== */
+h1,h2,h3,h4
+{
+    color: var(--navy-blue);
+    line-height: 1.3;
+    font-weight: 700;
+}
+h1
+{
+    font-size: 36px;
+}
+h2
+{
+    font-size: 28px;
+}
+h3
+{
+    font-size: 21px;
+}
+p
+{
+    margin-bottom: 12px;
+}
+/* ====
+5. LINK STYLING
+==== */
+a
+{
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+/* ====
+ 6. IMAGE STYLING
+ ==== */
+ img
+ {
+    max-width: 100%;
+    display: block;
+ }
+ /* ====
+ 7. GENERAL SECTION STYLING
+ ==== */
+ section
+ {
+    padding: 40px 6%;
+ }
+ /* ====
+  8. SELECTION HIGHLIGHT
+  ==== */
+  ::selection
+  {
+    background-color: var(--ocean-blue);
+    color: var(--white);
+  }
+  /*====
+  9.HEADER STYLING
+  ====*/
+  header{
+    background: linear-gradient(
+        135deg,
+        var(--navy-blue),
+        var(--ocean-blue)
+    );
+    color: var(--white);
+    padding: 25px 6% 0;
+    text-align: center;
+  }
+  /* AIRLINE NAME */
+  header h1{
+    color: var(--white);
+    font-size: 36px;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+
+  }
+  /**/
+  header p{
+    color: var(--light-gray);
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+  }
+  /* ==== 10. NAVIGATION BAR ====*/
+  nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-top: 1px solid rgba(255,255,255, 0.2);
+    padding: 15px 0;
+  }
+  /*navigation*/
+  nav a{
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: var(--transition);
+  }
+  /*==nn==*/
+  nav a:hover{
+    background-color: var(--gold);
+    color: var(--navy-blue);
+    transform: translateY(-2px);
+  }
+  /*===HEADER===*/
+  @media (max-width: 768px){
+    header h1{
+        font-size: 28px;
+    }
+    nav{
+        gap: 5px;
+    }
+    nav a{
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+  }
+  /*===HOMEPAGE HERO===*/
+  .hero{
+    min-height: 450px;
+    background: linear-gradient(
+        135deg,
+        var(--navy-blue),
+        var(--ocean-blue)
+    );
+    color:var(--white);
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items:center;
+    text-align: center;
+    padding: 80px 8%;
+  }
+  /*PART 2 HEADING*/
+  .hero h2{
+    color: var(--white);
+    font-size: 42px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+  }
+  /*paragraphshero*/
+  .hero p{
+    color: var(--light-gray);
+    font-size: 17px;
+    max-width: 650px;
+    margin-bottom: 15px;
+    line-height: 1.8;
+
+  }
+  /*BOOKING BUTTON HERO*/
+  .hero .button{
+    display: inline-block;
+    background-color: var(--gold);
+    color: var(--navy-blue);
+    font-size: 16px;
+    font-weight: 700;
+    padding: 14px 30px;
+    border-radius: 6px;
+    margin-top: 15px;
+    transition: var(--transition);
+
+  }
+  /*BUTTON hero hovver efect*/
+  .hero .button:hover{
+    background-color: var(--white);
+    color: var(--navy-blue);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+  }
+  /*responsiveness*/
+  @media(max-width: 768px){
+        .hero{
+            min-height: 380px;
+            padding: 60px 6%;
+        }
+        .hero h2{
+            font-size:30px;
+
+        }
+        .hero .button{
+            font-size:14px;
+            padding: 12px 24px;
+        }
+
+  }
+/*AL button styling*/
+button,
+.button{
+    display: inline-block;
+    background-color: var(--navy-blue);
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: var(--transition);
+
+}
+/*gen button*/
+button:hover,
+.button:hover{
+    background-color:var(--ocean-blue);
+    transform:translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.18)
+}
+/*click effect on the buttons*/
+button:active,
+.button:active{
+    transform:translateY(0);
+    box-shadow:none;
+}
+/*Disable unused buttons*/
+button:disabled{
+    background-color: var(--gray);
+    color:var(--light-gray);
+    cursor:not-allowed;
+    opacity: 0.7;
+    transform: none;
+    box-shadow: none;
+}
+/*GENERAL sectionns heading*/
+section:not(.hero) h2{
+    font-size:28px;
+    color:var(--navy-blue);
+    margin-bottom:20px;
+    letter-spacing:0.5px;
+}
+/*section subheadings*/
+section:not(.hero) h3{
+    font-size: 21px;
+    color: var(--ocean-blue);
+    margin-bottom:12px;
+}
+/*general content paagraps*/
+section:not(.hero) p {
+    color:var(--dark-gray);
+    font-size:16px;
+    line-height:1.8;
+    margin-bottom:18px;
+    max-width: 900px;
+}
+/*General content section designn*/
+main section:not(.hero){
+    background-color:var(--white);
+    margin:25px 6%;
+    border-radius:10px;
+    box-shadow: 0 4px 15px rgba(16, 43, 80, 0.08);
+    transition: var(--transition);
+
+}
+/*content section hover effect*/
+main section:not(.hero):hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(16, 43, 80, 0.12);
+    transition: var(--transition);
+}
+/*content section responsivity*/
+@media (max-width: 768px){
+    main section:not(.hero){
+        margin: 15px 3%;
+        padding: 25px 5%;
+    }
+    section:not(.hero) h2{
+     font-size:24px;   
+    }
+    section:not(.hero) h3{
+        font-size:19px;
+    }
+    section:not(.hero) p{
+        font-size: 15px;
+    }
+}
+/*Booking form layout*/
+#booking-form{
+    max-width:750px;
+    width:100%;
+    margin:30px auto;
+    padding:35px;
+    background-color: var(--background-color);
+    border-radius:12px;
+    border:1px solid var(--light-gray);
+    box-shadow: 0 5px 18px rgba(16, 43, 80, 0.08);
+}
+/*booking form labels*/
+#booking-form label{
+    display:block;
+    color: var(--navy-blue);
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:8px;
+}
+/*booking form input fields*/
+#booking-form input{
+    width:100%;
+    padding:13px 15px;
+    font-size:15px;
+    color:var(--text-color);
+    background-color: var(--white);
+    border:1px solid var(--gray);
+    border-radius:6px;
+    outline:none;
+    margin-bottom:18px;
+}
+/*booking form dropdown menus*/
+#booking-form select{
+    width:100%;
+    padding:13px 15px;
+    font-size: 15px;
+    color: var(--text-color);
+    background-color:var(--white);
+    border:1px solid var(--gray);
+    border-radius:6px;
+    cursor:pointer;
+    margin-bottom:18px;
+}
+/*booking form focus effects*/
+#booking-form input:focus,
+#booking-form select:focus{
+    border-color:var(--ocean-blue);
+    box-shadow:0 0 0 3px rgba(23, 107, 135, 0.15);
+    transition: var(--transition);
+}
+/*Flight results cards*/
+.flight-card{
+    background-color: var(--white);
+    border:1px solid var(--light-gray);
+    border-left: 5px solid var(--ocean-blue);
+    border-radius: 10px;
+    padding: 25px;
+    margin:20px auto;
+    max-width: 750px;
+    box-shadow: 0 4px 12px rgba(16, 43, 80, 0.08);
+    transition: var(--transition);
+}
+/*flight card hovre*/
+.flight-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 8px 20px rgba(16, 43, 80, 0.13);
+}
+/*flight card heading*/
+.flight-card h3{
+    color:var(--navy-blue);
+    font-size:20px;
+    margin-bottom:15px;
+}
+/*flight card details*/
+.flight-card p {
+    color:var(--dark-gray);
+    font-size: 15px;
+    margin-bottom:10px;
+    line-height: 1.6;
+}
+/*flight price higjlight*/
+.flight-card p:last-of-type {
+    color:var(--ocean-blue);
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+/*flight selection buttons*/
+.flight-card .select-flight {
+    background-color: var(--navy-blue);
+    color: var(--white);
+    padding: 11px 22px;
+    font-size: 14px;
+    border-radius: 6px;
+    margin-top:10px;
+}
+/*flight selection button hover*/
+.flight-card .select-flight:hover {
+    background-color: var(--ocean-blue);
+}
+/*selected flight button*/
+.flight-card .flight-selected {
+    background-color: var(--gold);
+    color: var(--navy-blue);
+}
+/*booking confirmation card*/
+.confirmation-card {
+    max-width: 750px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: var(--white);
+    border: 1px solid var(--light-gray);
+    border-top: 5px solid var(--gold);
+    border-radius:10px;
+    box-shadow:0 5px 18px rgba(16, 43, 80, 0.1);
+}
+/*confirmation heading*/
+.confirmation-card h2 {
+    color: var(--navy-blue);
+    margin-bottom: 20px;
+}
+/*confirmation details*/
+.confirmation-card p {
+    color: var(--dark-gray);
+    font-size:15px;
+    margin-bottom: 12px;
+}
+/*confirmation success message*/
+.confirmation-card h3 {
+    color: var(--ocean-blue);
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+/*flight results responsiveness*/
+@media (max-width: 768px) {
+    .flight-card {
+        padding: 20px;
+        margin: 15px auto;
+    }
+    .flight-card h3 {
+        font-size: 18px;
+    }
+    .flight-card p {
+        font-size: 14px;
+    }
+    .flight-card .select-flight {
+        width: 100%;
+        padding:12px;
+    }
+    .confirmation-card {
+        padding:20px;
+        margin: 20px auto;
+    }
+    .confirmation-card h2 {
+        font-size: 22px;
+    }
+    .confirmation-card h3 {
+        font-size: 18px;
+    }
+}
+/*Destinnation card */
+main section:not(.hero):has(a[href="booking.html"]) {
+
+    border: 1px solid var(--light-gray);
+
+    border-top: 4px solid var(--ocean-blue);
+
+    transition: var(--transition);
+
+}
+/* Destination card hover effect*/
+
+main section:not(.hero):has(a[href="booking.html"]):hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 22px rgba(16, 43, 80, 0.15);
+
+}
+/* destination card heading*/
+main section:has(a[href="booking.html"]) h2 {
+
+    color: var(--navy-blue);
+
+    font-size: 25px;
+
+    margin-bottom: 15px;
+}
+/* Destintion description*/
+main section:has(a[href="booking.html"]) p {
+
+    color: var(--dark-gray);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+}
+/* DESTINATION CODES */
+main section:has(a[href="booking.html"]) strong {
+
+    color: var(--ocean-blue);
+
+    font-weight: 700;
+}
+/*destination booking links*/
+main section:has(a[href="booking.html"]) a {
+    display: inline-block;
+    background-color:var(--navy-blue);
+    color:var(--white);
+    padding: 11px 22px;
+    font-size:14px;
+    font-weight:600;
+    border-radius:6px;
+    margin-top: 10px;
+    transition:var(--transition);
+}
+/*destination link hover effect*/
+main section:has(a[href="booking.html"]) a:hover {
+    background-color: var(--gold);
+    color:var(--navy-blue);
+    transform: translateY(-3px);
+}
+/*Destination card spacing */
+   main section:has(a[href="booking.html"]) {
+    padding: 35px;
+}
+/* paragraoh spacing */
+main section:has(a[href="booking.html"]) p {
+    margin-bottom: 15px;
+}
+/* card width */
+main section:has(a[href="booking.html"]) {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+/*DESTINATION CARD RESPONSIVENESS*/
+@media (max-width: 768px) {
+    main section:has(a[href="booking.html"]) {
+        padding:25px 20px;
+        margin: 15px 3%;
+    }
+    main section:has(a[href="booking.html"]) h2 {
+      font-size: 22px;  
+    }
+    main section:has(a[href="booking.html"]) p {
+        font-size:14px;
+    }
+    main section:has(a[href="booking.html"]) a {
+        padding:10px 18px;
+        font-size:13px;
+    }
+}
+/*SERVICES DESIGN*/
+main section:not(.hero):not(:has(a[href="booking.html"])) h2 {
+    color:var(--navy-blue);
+    font-size:25px;
+    margin-bottom:15px;
+}
+/* SERvices styling*/
+main section:not(.hero) p {
+color: var(--dark-gray);
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 850px;
+    margin-bottom: 15px;
+}
+/* SERVICES TEXT SPACING */
+main section:not(.hero) {
+    padding: 35px;
+}
+/* SERVICES border */
+main section:not(.hero):hover {
+    border-top-color: var(--gold);
+}
+
+/*SERVICES PAGe rsponsiveness*/
+@media (max-width: 768px) {
+    main section:not(.hero) {
+        padding: 25px 20px;
+    }
+    main section:not(.hero) h2 {
+        font-size: 22px;
+    }
+    main section:not(.hero) p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+}
+/*SERVICES buttons*/
+main section a[href="booking.html"] {
+    display: inline-block;
+    background-color: var(--navy-blue);
+    color: var(--white);
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    margin-top: 10px;
+    transition: var(--transition);
+}
+/* SERVICES BOOKING BUTTON HOVER */
+main section a[href="booking.html"]:hover {
+    background-color: var(--gold);
+    color: var(--navy-blue);
+    transform: translateY(-3px);
+}
+/*About Us styleing*/
+main section:not(.hero) h2 {
+    color:var(--navy-blue);
+    font-size: 26px;
+    margin-bottom: 18px;
+}
+/*Paragraphs in the about us*/
+main section:not(.hero) p {
+    color: var(--dark-gray);
+    font-size: 16px;
+    line-height:1.9;
+    max-width: 900px;
+}
+main section:not(.hero) li {
+    color: var(--dark-gray);
+    font-size: 16px;
+    margin-bottom:10px;
+}
+/*ABOUT US values design*/
+main section:not(.hero) li {
+    background-color: var(--background-color);
+    padding: 12px 18px;
+    border-left: 4px solid var(--ocean-blue);
+    border-radius: 5px;
+    list-style-position: inside;
+    transition: var(--transition);
+}
+/* CORE values hover effect */
+main section:not(.hero) li:hover {
+    background-color: var(--light-gray);
+    border-left-color: var(--gold);
+    transform: translateX(5px);
+}
+/*ABOUT US book a flight button*/
+main section a[href="booking.html"] {
+    display: inline-block;
+    background-color: var(--navy-blue);
+    color: var(--white);
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    margin-top: 10px;
+    transition: var(--transition);
+}
+/* ABOUT US button hover effect */
+main section a[href="booking.html"]:hover {
+    background-color: var(--gold);
+    color: var(--navy-blue);
+    transform: translateY(-3px);
+}
+/* Contact form layout */
+#contact-form {
+    max-width: 750px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 35px;
+    background-color: var(--background-color);
+    border: 1px solid var(--light-gray);
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(16, 43, 80, 0.08);
+}
+
+/* ==========================================
+   42. CONTACT FORM LABELS
+   ========================================== */
+
+#contact-form label {
+
+    display: block;
+
+    color: var(--navy-blue);
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    margin-bottom: 8px;
+
+}
+
+
+/* Contact form input fields */
+#contact-form input {
+    width: 100%;
+    padding: 13px 15px;
+    font-size: 15px;
+    color: var(--text-color);
+    background-color: var(--white);
+    border: 1px solid var(--gray);
+    border-radius: 6px;
+    outline: none;
+    margin-bottom: 18px;
+}
+/* contact message box*/
+#contact-form textarea {
+    width: 100%;
+    min-height: 150px;
+    padding: 13px 15px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-color);
+    background-color: var(--white);
+    border: 1px solid var(--gray);
+    border-radius: 6px;
+    outline: none;
+    resize: vertical;
+    margin-bottom: 18px;
+}
+/*Contact form focus effects*/
+#contact-form input:focus,
+#contact-form textarea:focus{
+    border-color: var(--ocean-blue);
+    box-shadow: 0 0 0 3px rgba(23, 107,135, 0.15);
+    transition: var(--transition);
+}
+/*Contact submit button*/
+#contact-form button {
+    background-color: var(--navy-blue);
+    color: var(--white);
+    padding: 13px 28px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+#contact-form button:hover {
+    background-color: var(--gold);
+    color: var(--navy-blue);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+/*Contact info styling*/
+main section p strong {
+    color: var(--navy-blue);
+    font-weight: 700;
+    margin-right:8px;
+}
+/*responsive contact form*/
+@media (max-width: 768px) {
+    #contact-form {
+        padding: 20px;
+    }
+    #contact-form input,
+    #contact-form select,
+    #contact-form textarea {
+        font-size: 14px;
+    }
+    #contact-form button {
+        width: 100%;
+    }
+}
+/*footer design*/
+footer {
+    background: linear-gradient(
+        135deg,
+        var(--navy-blue),
+        var(--ocean-blue)
+    );
+    color: var(--white);
+    text-align: center;
+    padding:25px 15px;
+    margin-top:40px;
+    border-top:4px solid var(--gold);
+}
+/*footer text styling*/
+footer p {
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+/*responsive footer on differrent media*/
+@media (max-width: 768px) {
+    footer {
+        padding: 20px 12px;
+        margin-top: 25px;
+    }
+    footer p {
+        font-size:13px;
+    }
+}
+/*responsive main content on differrent media*/
+@media (max-width:768px) {
+    main {
+        padding:10px;
+    }
+    main section:not(.hero) {
+        margin: 15px 2%;
+        padding: 22px;
+    }
+}
+/*responsive navigation on differrent media*/
+@media (max-width: 768px) {
+    nav ul {
+        display:flex;
+        flex-wrap:wrap;
+        justify-content: center;
+        gap: 10px;
+        padding:10px;
+    }
+    nav ul li a {
+      font-size:14px;
+      padding: 8px 12px;  
+    }
+}
+/*Responsive hero on different media*/
+@media (max-width: 768px) {
+    .hero {
+        min-height: 350px;
+        padding: 40px 20px;
+        text-align: center;
+    }
+    .hero h2 {
+        font-size: 28px;
+    }
+    .hero p {
+        font-size: 15px;
+    }
+}
+/*Responsive flight cards on different media*/
+@media (max-width: 768px) {
+    .flight-card,
+    .confirmation-card {
+        width: 100%;
+        padding: 20px;
+        margin: 15px auto;
+    }
+    .flight-card h3,
+    .confirmation-card h2 {
+        font-size: 20px;
+    }
+    .flight-card p,
+    .confirmation-card p {
+        font-size: 14px;
+    }
+}
+/*Responsive destiantion cards on different media*/
+@media (max-width: 768px) {
+    main section:not(.hero):has(a[href="booking.html"]) {
+        padding: 22px;
+        margin: 15px 2%;
+    }
+    main section:not(.hero):has(a[href="booking.html"]) h2 {
+        font-size: 21px;
+    }
+    main section:not(.hero):has(a[href="booking.html"]) a {
+        font-size: 14px;
+        padding: 10px 18px;
+    }
+}
+/*Responsive forms on differnent media */
+@media (max-width: 768px) {
+    #booking-form,
+    #contact-form {
+        width: 100%;
+        padding: 20px;
+    }
+    #booking-form input,
+    #booking-form select,
+    #contact-form input,
+    #contact-form textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+/*Resposive texts on different media */
+@media (max-width: 768px) {
+    main section:not(.hero) h2 {
+        font-size: 22px;
+    }
+    main section:not(.hero) h3 {
+        font-size: 19px;
+    }
+    main section:not(.hero) p,
+    main section:not(.hero) li {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+}
+/*Responsive oimages on different media*/
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+/*Small screen responsivenes */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 24px;
+    }
+    header p {
+        font-size: 13px;
+    }
+    nav ul {
+        gap: 6px;
+    }
+    nav ul li a {
+        font-size: 12px;
+        padding: 7px 9px;
+    }
+    .hero h2 {
+        font-size: 24px;
+    }
+    main section:not(.hero) {
+        padding: 18px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
